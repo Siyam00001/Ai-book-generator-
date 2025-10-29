@@ -1,0 +1,5 @@
+{
+  "name": "AI Book Generator",
+  "description": "An application that uses AI to generate a short, two-chapter book based on a user-provided title, outline, and genre. The AI first creates a detailed plot, then writes each chapter sequentially to produce a cohesive story.",
+  "requestFramePermissions": []
+}
